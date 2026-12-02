@@ -1,0 +1,7 @@
+{
+  "name": "@hypothesis/database-types",
+  "version": "2.0.0",
+  "private": true,
+  "main": "src/database.types.ts",
+  "types": "src/database.types.ts"
+}
