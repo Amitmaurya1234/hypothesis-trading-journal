@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Hypothesis Trading Journal",
+    "slug": "hypothesis-trading-journal",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hypothesis.tradingjournal"
+    },
+    "android": {
+      "package": "com.hypothesis.tradingjournal",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
