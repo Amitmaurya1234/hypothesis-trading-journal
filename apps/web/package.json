@@ -23,6 +23,8 @@
     "@hypothesis/supabase-client": "workspace:*",
     "@hypothesis/database-types": "workspace:*",
     "@hypothesis/design-tokens": "workspace:*",
+    "@hypothesis/validation": "workspace:*",
+    "@hypothesis/config": "workspace:*",
     "clsx": "^2.1.0",
     "tailwind-merge": "^2.2.0"
   },
